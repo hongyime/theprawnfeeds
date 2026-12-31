@@ -1,0 +1,2 @@
+# False-positive test fixture (request-bounds); historical fingerprint only, future commits still scanned.
+228e71a714526b1250b069385b15dba20c931ce9:test/request-bounds.test.js:generic-api-key:48
